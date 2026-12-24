@@ -1,0 +1,154 @@
+
+@page {
+    size: 215mm 330mm;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+body {
+    margin: 0;
+    background: #e5e7eb;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12.5pt;
+}
+
+.bar {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+}
+
+.bar button {
+    border: 0;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #000;
+    color: #fff;
+}
+
+.bar button.biasa {
+    background: #fff;
+    color: #000;
+    border: 1px solid #d1d5db;
+}
+
+.lembar {
+    position: relative;
+    width: 215mm;
+    height: 165mm;
+    margin: 0 auto 24px;
+    padding: 9mm 14mm 6mm;
+    background: #fff;
+    border-bottom: 1px dashed #9ca3af;
+    overflow: hidden;
+}
+
+.judul {
+    margin: 0 0 4mm;
+    padding-bottom: 3mm;
+    border-bottom: 2px solid #000;
+    text-align: center;
+    font-size: 16pt;
+    font-weight: 800;
+    letter-spacing: .6px;
+}
+
+table.kartu {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.kartu td {
+    border: 1.5px solid #000;
+    padding: 0 4mm;
+    height: 11.5mm;
+    vertical-align: middle;
+}
+
+table.kartu td.k {
+    width: 46mm;
+    background: #f3f4f6;
+    font-weight: 700;
+}
+
+table.kartu td.t {
+    width: 9mm;
+    padding: 0;
+    text-align: center;
+    background: #f3f4f6;
+}
+
+table.kartu .kecil {
+    margin-left: 4px;
+    font-size: 9.5pt;
+    font-weight: 400;
+    color: #444;
+}
+
+.bawah {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: 4mm;
+}
+
+.kaki {
+    margin: 0;
+    font-size: 9.5pt;
+    color: #444;
+}
+
+.ttd {
+    width: 58mm;
+    text-align: center;
+    font-size: 11pt;
+}
+
+.ttd .ruang {
+    height: 13mm;
+}
+
+.ttd .nama {
+    border-top: 1.5px solid #000;
+    padding-top: 1mm;
+    font-weight: 700;
+}
+
+.batal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-18deg);
+    border: 4px solid #b91c1c;
+    color: #b91c1c;
+    padding: 4px 22px;
+    font-size: 32pt;
+    font-weight: 800;
+    opacity: .35;
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .bar {
+        display: none;
+    }
+
+    .lembar {
+        margin: 0;
+        width: 215mm;
+        height: 165mm;
+    }
+}
